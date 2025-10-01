@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Varshitha Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">MyPortfolio</div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+      <div class="theme-toggle" id="theme-toggle">🌙</div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Hello, I'm <span>Varshitha</span></h1>
+      <p id="typing-text"></p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <div class="about-content">
+      <div class="about-text fade-in">
+        <p>
+          I am a student enthusiastic about technology and design. I love building interactive, user-friendly web applications and exploring new tools in the tech world.
+        </p>
+        <a href="resume.pdf" class="btn" download>Download Resume</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <h2>My Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card fade-in">
+        <i class="fab fa-html5 fa-3x" style="color:#e34f26;"></i>
+        <h3>HTML5</h3>
+      </div>
+      <div class="skill-card fade-in">
+        <i class="fab fa-css3-alt fa-3x" style="color:#1572B6;"></i>
+        <h3>CSS3</h3>
+      </div>
+      <div class="skill-card fade-in">
+        <i class="fab fa-js fa-3x" style="color:#f7df1e;"></i>
+        <h3>JavaScript</h3>
+      </div>
+      <div class="skill-card fade-in">
+        <i class="fab fa-python fa-3x" style="color:#3776AB;"></i>
+        <h3>Python</h3>
+      </div>
+      <div class="skill-card fade-in">
+        <i class="fas fa-network-wired fa-3x" style="color:#00c6ff;"></i>
+        <h3>Networking</h3>
+      </div>
+      <div class="skill-card fade-in">
+        <i class="fas fa-shield-alt fa-3x" style="color:#6a11cb;"></i>
+        <h3>Cybersecurity</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2>My Projects</h2>
+    <div class="project-grid">
+      <div class="project-card fade-in">
+        <h3>Minimising False Positive Rates in Cybersecurity</h3>
+        <p>
+          Analyzed and reduced false positive rates in cybersecurity alert systems by applying data filtering techniques and refining detection rules. Improved incident response efficiency by enhancing the accuracy of threat identification mechanisms.
+        </p>
+        <a href="#" target="_blank" class="btn">View Details</a>
+      </div>
+
+      <div class="project-card fade-in">
+        <h3>Cyber Threat Detection - Network Intrusion Detection System</h3>
+        <p>
+          Developed a hybrid NIDS using signature-based and anomaly-based detection with machine learning for accurate, real-time cyber threat detection. Monitors network traffic to identify threats like port scans, SQL injections, XSS, DoS/DDoS attacks, and zero-day exploits.
+        </p>
+        <a href="#" target="_blank" class="btn">View Details</a>
+      </div>
+
+      <div class="project-card fade-in">
+        <h3>Interactive Digital Portfolio</h3>
+        <p>
+          Created a dynamic portfolio website with sections About Me, Skills, Projects, and Contact with smooth navigation, animations, and interactive elements using HTML, CSS, and JavaScript.
+        </p>
+        <a href="#" target="_blank" class="btn">View Demo</a>
+      </div>
+
+      <div class="project-card fade-in">
+        <h3>Portfolio Website</h3>
+        <p>Personal portfolio with responsive design using HTML, CSS, and JavaScript.</p>
+        <a href="https://github.com/yourusername/portfolio" target="_blank" class="btn">View Code</a>
+      </div>
+
+      <div class="project-card fade-in">
+        <h3>Quiz App</h3>
+        <p>A JavaScript-based quiz app with score tracking and interactive UI.</p>
+        <a href="https://github.com/yourusername/quiz-app" target="_blank" class="btn">View Code</a>
+      </div>
+
+      <div class="project-card fade-in">
+        <h3>Blog Platform</h3>
+        <p>Dynamic blog system with user login, CMS features, and database integration.</p>
+        <a href="https://github.com/yourusername/blog-platform" target="_blank" class="btn">View Code</a>
+      </div>
+
+      <div class="project-card fade-in">
+        <h3>Weather App</h3>
+        <p>Fetches real-time weather data using an API, shows temperature & forecast.</p>
+        <a href="https://github.com/yourusername/weather-app" target="_blank" class="btn">View Code</a>
+      </div>
+
+      
+    </div>
+
+  <section id="contact" class="contact">
+  <div class="contact-container">
+    <h2>Contact Me</h2>
+    <form id="contact-form">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required rows="5"></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p id="form-status"></p>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Varshitha | All rights reserved</p>
+  </footer>
+
+</body>
+</html>
